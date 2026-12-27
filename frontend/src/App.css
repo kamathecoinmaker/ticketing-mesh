@@ -1,0 +1,13 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: sans-serif; background: #0d0d1a; }
+.app-container { display: flex; justify-content: center; min-height: 100vh; }
+.main-content { display: flex; padding: 30px; gap: 30px; }
+.stadium-area { flex: 1; }
+.stadium-area h1 { text-align: center; color: white; margin-bottom: 25px; }
+.seat-grid { display: grid; grid-template-columns: repeat(10, 65px); gap: 10px; justify-content: center; }
+.seat { width: 65px; height: 65px; display: flex; align-items: center; justify-content: center; border-radius: 8px; font-weight: bold; cursor: pointer; transition: all .2s; }
+.seat.available { background: #27ae60; }
+.seat.pending { background: #f1c40f; animation: pulse 1s infinite; cursor: not-allowed; }
+.seat.sold { background: #e74c3c; cursor: not-allowed; }
+@keyframes pulse { 50% { transform: scale(1.05); } }
+.logout-btn { position: absolute; top: 20px; right: 20px; }
